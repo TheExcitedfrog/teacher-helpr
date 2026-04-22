@@ -1,0 +1,26 @@
+# 敏感配置
+.env
+*.env
+
+# Xcode
+*.xcuserdata
+DerivedData/
+*.xcworkspace
+build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.moved-aside
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift Package Manager
+.build/
+Packages/
+
+# CocoaPods
+Pods/
